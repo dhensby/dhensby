@@ -30,9 +30,9 @@ I'm also a passionate open source advocate and adopter of standards. I maintain 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dhensby&show_icons=true&hide_border=true&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=dhensby&show_icons=true&hide_border=true&theme=default" />
-    <img src="https://github-readme-stats.vercel.app/api?username=dhensby&show_icons=true&hide_border=true&theme=default" alt="Dan's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
+    <img src="./profile/stats-light.svg" alt="Dan's GitHub Stats" />
   </picture>
 </p>
 
